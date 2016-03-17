@@ -1,6 +1,6 @@
 ## Ophidean Modules
 * **Geometry**: Defines geometry-related classes (e.g., point, polygon, Manhattan distance);
-* **[Entity](https://github.com/eclufsc/openeda/wiki/Home)**: Entity-property system used in almost all modules;
+* **[Entity](https://github.com/eclufsc/openeda/wiki/Entity-Property-System)**: Entity-property system used in almost all modules;
 * **Standard Cell**: Entity system that defines the Standard-Cells and its pins;
 * **Netlist**: Defines a super-hypergraph of cells (supernodes), pins (nodes) (including pads) and nets (hyperedges);
 * **Interconnection**: Defines the RC-Tree structure and provides functions for wirelength estimation;
