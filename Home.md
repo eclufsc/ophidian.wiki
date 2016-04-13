@@ -1,4 +1,4 @@
-![width=200](https://raw.githubusercontent.com/eclufsc/ophidian/master/logo.png)
+<img src="https://raw.githubusercontent.com/eclufsc/ophidian/master/logo.png" width="200">
 
 ## What is Ophidian?
 Ophidian is an open source library for physical design research and teaching.
