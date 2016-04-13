@@ -1,4 +1,6 @@
-## Ophidean Modules
+![](https://raw.githubusercontent.com/eclufsc/ophidian/master/logo.png)
+
+## Ophidian Modules
 * **Geometry**: Defines geometry-related classes (e.g., point, polygon, Manhattan distance);
 * **[Entity](https://github.com/eclufsc/openeda/wiki/Entity-Property-System)**: Entity-property system used in almost all modules;
 * **Standard Cell**: Entity system that defines the Standard-Cells and its pins;
