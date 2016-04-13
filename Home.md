@@ -1,4 +1,7 @@
-![](https://raw.githubusercontent.com/eclufsc/ophidian/master/logo.png)
+![width=200](https://raw.githubusercontent.com/eclufsc/ophidian/master/logo.png)
+
+## What is Ophidian?
+Ophidian is an open source library for physical design research and teaching.
 
 ## Ophidian Modules
 * **Geometry**: Defines geometry-related classes (e.g., point, polygon, Manhattan distance);
