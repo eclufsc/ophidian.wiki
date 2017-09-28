@@ -20,7 +20,7 @@ Ophidian is an open source library for physical design research and teaching.
 3. Create a build folder and go inside: `mkdir build`, `cd build`
 4. Run cmakewith the right parameters: `cmake .. -DCMAKE_BUILD_TYPE=Release`
 5. Run the Makefile: `make`
-6. It creates an executable that you can launch: `./test/run_tests`
+6. It creates an executable that you can launch: `./test/ophidian_tests`
 
 You will probably need some libraries such as boost, glog and flex.
 
